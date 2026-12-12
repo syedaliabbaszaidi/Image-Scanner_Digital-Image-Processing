@@ -1,0 +1,61 @@
+variant,file,cer,wer,seconds
+original photo,text_01.jpg,0.0,0.0,1.2650595380000595
+original photo,text_02.jpg,0.48854166666666665,0.6303030303030303,1.0470814180000616
+original photo,text_03.jpg,0.0,0.0,1.1015610950000791
+original photo,text_04.jpg,0.0010309278350515464,0.00625,1.4293313090001902
+original photo,text_05.jpg,1.0,1.0,0.5024728469998081
+original photo,text_06.jpg,0.011434511434511435,0.03125,1.1358543720000398
+original photo,text_07.jpg,0.11783107403545359,0.17901234567901234,1.1406949380000242
+original photo,text_08.jpg,0.014256619144602852,0.06962025316455696,1.0877932239998245
+original photo,text_09.jpg,0.7783558792924038,0.8227848101265823,0.7332751839999219
+original photo,text_10.jpg,0.05402650356778797,0.043478260869565216,0.9949530430001232
+original photo,text_11.jpg,1.0,1.0,0.5305522080000173
+original photo,text_12.jpg,0.6928645294725957,0.85,0.94111222000015
+straightened only,text_01.jpg,0.0,0.0,1.0781312910000906
+straightened only,text_02.jpg,0.0,0.0,1.0268323880000025
+straightened only,text_03.jpg,0.0,0.0,1.0374478720000297
+straightened only,text_04.jpg,0.0,0.0,1.3731231920000937
+straightened only,text_05.jpg,0.0,0.0,1.0599527800000033
+straightened only,text_06.jpg,0.0,0.0,1.1041709219998666
+straightened only,text_07.jpg,0.0,0.0,1.1512669050000568
+straightened only,text_08.jpg,0.0,0.0,1.1259623319999719
+straightened only,text_09.jpg,0.0,0.0,1.1095453469999939
+straightened only,text_10.jpg,0.0,0.0,1.0518804549999459
+straightened only,text_11.jpg,0.0,0.0,1.1477587830001994
+straightened only,text_12.jpg,0.0,0.0,1.1902394340002047
+enhanced: gray,text_01.jpg,0.0,0.0,0.8283848440000838
+enhanced: gray,text_02.jpg,0.0,0.0,0.7805760220001048
+enhanced: gray,text_03.jpg,0.0,0.0,0.8643774800000301
+enhanced: gray,text_04.jpg,0.0,0.0,0.8889128800001345
+enhanced: gray,text_05.jpg,0.0,0.0,0.9669803839999531
+enhanced: gray,text_06.jpg,0.0,0.0,0.8230084659999193
+enhanced: gray,text_07.jpg,0.0,0.0,0.9210980200000449
+enhanced: gray,text_08.jpg,0.0,0.0,0.850361907999968
+enhanced: gray,text_09.jpg,0.0,0.0,0.7601796919998378
+enhanced: gray,text_10.jpg,0.0,0.0,0.8156584329999532
+enhanced: gray,text_11.jpg,0.0,0.0,0.8884214020001764
+enhanced: gray,text_12.jpg,0.0,0.0,0.9161526740001591
+enhanced: B&W (Otsu),text_01.jpg,0.0,0.0,0.663380257999961
+enhanced: B&W (Otsu),text_02.jpg,0.0,0.0,0.6674676530001307
+enhanced: B&W (Otsu),text_03.jpg,0.0,0.0,0.7261508520000461
+enhanced: B&W (Otsu),text_04.jpg,0.0,0.0,0.7502299639998
+enhanced: B&W (Otsu),text_05.jpg,0.0,0.0,0.7693812399998023
+enhanced: B&W (Otsu),text_06.jpg,0.0,0.0,0.7198754490000283
+enhanced: B&W (Otsu),text_07.jpg,0.0,0.0,0.7382292939998933
+enhanced: B&W (Otsu),text_08.jpg,0.0,0.0,0.7852325660001043
+enhanced: B&W (Otsu),text_09.jpg,0.0,0.0,0.6308376899999075
+enhanced: B&W (Otsu),text_10.jpg,0.0,0.0,0.7192491340001652
+enhanced: B&W (Otsu),text_11.jpg,0.0,0.0,0.7061458700000003
+enhanced: B&W (Otsu),text_12.jpg,0.0,0.0,0.6368217970000387
+enhanced: adaptive,text_01.jpg,0.0,0.0,0.6864991429999918
+enhanced: adaptive,text_02.jpg,0.0,0.0,0.7373487669999577
+enhanced: adaptive,text_03.jpg,0.0,0.0,0.921704611999985
+enhanced: adaptive,text_04.jpg,0.0,0.0,0.6897061289998874
+enhanced: adaptive,text_05.jpg,0.0,0.0,0.7751675850001902
+enhanced: adaptive,text_06.jpg,0.0,0.0,0.7213505209999767
+enhanced: adaptive,text_07.jpg,0.0010427528675703858,0.012345679012345678,0.6796040599999742
+enhanced: adaptive,text_08.jpg,0.0,0.0,0.7046640749999824
+enhanced: adaptive,text_09.jpg,0.0,0.0,0.6286970730000121
+enhanced: adaptive,text_10.jpg,0.0,0.0,0.7487749539998276
+enhanced: adaptive,text_11.jpg,0.0,0.0,0.7644060049999553
+enhanced: adaptive,text_12.jpg,0.0,0.0,0.6443445610000254

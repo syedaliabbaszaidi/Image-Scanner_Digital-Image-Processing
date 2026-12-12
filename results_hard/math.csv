@@ -1,0 +1,13 @@
+file,truth,predicted,match,similarity,preview_ok,seconds
+math_01.jpg,x=\frac{-b\pm\sqrt{b^{2}-4ac}}{2a},x={\frac{-b\pm{\sqrt{b^{2}-4a c\ }}}{2a}},True,1.0,True,1.431497150000041
+math_02.jpg,"\int_{0}^{1}x^{2}\,dx=\frac{1}{3}","\int_{0}^{1}x^{2}\,d x=\\}",False,0.7142857142857143,False,0.3911305290000655
+math_03.jpg,E=mc^{2},E=m c^{2},True,1.0,True,0.16534275000003618
+math_04.jpg,a^{2}+b^{2}=c^{2},a^{2}+b^{2}=c^{2},True,1.0,True,0.30349428899990016
+math_05.jpg,\sum_{k=1}^{n}k=\frac{n(n+1)}{2},\sum_{k=1}^{n}k={\frac{n(n+1)}{2}},True,1.0,True,0.44280647300001874
+math_06.jpg,\frac{d}{dx}\sin x=\cos x,"{\frac{d}{d x}}\mathrm{sin}\,x=\cos x",True,1.0,True,0.3337909370000034
+math_07.jpg,e^{i\pi}+1=0,e^{i\pi}+1=0,True,1.0,True,0.20597923599984824
+math_08.jpg,A=\pi r^{2},A=\pi r^{2},True,1.0,True,0.15159173799997916
+math_09.jpg,\lim_{x\to 0}\frac{\sin x}{x}=1,\operatorname*{lim}_{x\to0}{\frac{\sin x}{x}}=1,True,1.0,False,0.4075232549998873
+math_10.jpg,\sqrt{x^{2}+y^{2}}=r,\sqrt{x^{2}+y^{2}}=r,True,1.0,True,0.2450714600001902
+math_11.jpg,f(x)=ax^{2}+bx+c,"f(x)=a x^{2}+b x+c\,",True,1.0,True,0.35989669800005686
+math_12.jpg,\log_{2}8=3,\log_{2}8=3,True,1.0,True,0.18432635800013486
